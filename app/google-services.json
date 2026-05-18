@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641875864996",
+    "project_id": "dbtaskflow",
+    "storage_bucket": "dbtaskflow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641875864996:android:1f31a420d5be3353bce531",
+        "android_client_info": {
+          "package_name": "com.example.taskflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_xzM2R4EK0298kOeDNKJUSbuw53kE48I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Novo Registro"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Título do Registro:"
+        android:textStyle="bold"
+        android:textColor="#555555"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editTituloRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Ex: Estudar para a prova de Java"
+        android:inputType="textCapSentences"
+        android:background="@android:drawable/edit_text"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Descrição / Detalhes:"
+        android:textStyle="bold"
+        android:textColor="#555555"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editDescricaoRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Digite os detalhes do seu registro aqui..."
+        android:inputType="textMultiLine"
+        android:gravity="top|left"
+        android:background="@android:drawable/edit_text"
+        android:padding="10dp"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnSalvarRegistro"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="💾 Salvar Registro"
+        android:textSize="16sp"
+        android:backgroundTint="#00875A"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
